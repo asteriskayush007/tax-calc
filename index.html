@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>India Income Tax Calculator</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+</head>
+<body>
+<div class="card">
+<h2>Income Tax Calculator</h2>
+<label>Salary (Annual)</label>
+<input id="salary" type="number" placeholder="Enter salary" />
+<label>Other Income</label>
+<input id="other" type="number" placeholder="Interest/Rent etc" />
+<label>Deductions (Old regime only)</label>
+<input id="deduction" type="number" placeholder="80C/HRA etc" />
+<label>Regime</label>
+<select id="regime">
+<option value="new">New Regime</option>
+<option value="old">Old Regime</option>
+</select>
+<button onclick="calculateTax()">Calculate Tax</button>
+<div class="result" id="output"></div>
+</div>
+
+</body>
+</html>
